@@ -1,0 +1,51 @@
+{
+    "name": "@lunizunie/range",
+    "version": "1.0.0",
+    "description": "Generate numeric ranges with configurable steps and endpoint inclusion.",
+    "keywords": [
+        "range",
+        "numbers",
+        "sequence",
+        "interval"
+    ],
+    "homepage": "https://github.com/LuniZunie/range#readme",
+    "bugs": "https://github.com/LuniZunie/range/issues",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/LuniZunie/range.git"
+    },
+    "license": "MIT",
+    "author": "LuniZunie",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./index.d.mts",
+                "default": "./index.mjs"
+            },
+            "require": {
+                "types": "./index.d.cts",
+                "default": "./index.js"
+            }
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "index.js",
+        "index.mjs",
+        "index.d.ts",
+        "index.d.cts",
+        "index.d.mts"
+    ],
+    "sideEffects": false,
+    "engines": {
+        "node": ">=12.17"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "node --test"
+    }
+}
