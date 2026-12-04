@@ -1,6 +1,6 @@
 {
     "name": "@lunizunie/range",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Generate numeric ranges with configurable steps and endpoint inclusion.",
     "keywords": [
         "range",
